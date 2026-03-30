@@ -32,6 +32,19 @@ This first release intentionally stops after Puzzle 03. Later versions can add P
 
 The release notebook is a student notebook, so the Puzzle 01-03 kernel bodies still contain TODOs. Until students fill those in, the corresponding puzzle check cells will raise `NotImplementedError`.
 
+## How To Launch The Visualizer
+
+Each implemented demo or puzzle cell ends with a commented `# viz_launch()`.
+
+To use the visualizer:
+
+1. First run the cell normally and make sure the kernel output is correct.
+2. Uncomment the final `viz_launch()` line in that cell.
+3. Run the cell again.
+4. Open the generated local or public link from the cell output.
+
+If you do not need the visualizer for a puzzle, leave `viz_launch()` commented out.
+
 ## Visualizer And LLM
 
 - `pre_trace` is enabled by default in the notebook.
